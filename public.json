@@ -1,0 +1,85 @@
+{
+ "schema": 1,
+ "pushed_at": "2027-01-02T21:26:31+08:00",
+ "agents": {
+  "scout": {
+   "state": "waiting",
+   "since": "2026-12-31T12:17:29+08:00",
+   "seen_at": "2026-12-31T12:17:29+08:00"
+  },
+  "analyst": {
+   "state": "done",
+   "since": "2026-12-28T15:59:13+08:00",
+   "seen_at": "2026-12-28T15:59:13+08:00"
+  },
+  "writer": {
+   "state": "done",
+   "since": "2026-12-31T10:18:22+08:00",
+   "seen_at": "2026-12-31T10:18:22+08:00"
+  },
+  "card": {
+   "state": "done",
+   "since": "2026-12-29T02:43:38+08:00",
+   "seen_at": "2026-12-29T02:43:38+08:00"
+  },
+  "video": {
+   "state": "done",
+   "since": "2026-12-31T11:03:52+08:00",
+   "seen_at": "2026-12-31T11:03:52+08:00"
+  },
+  "reviewer": {
+   "state": "done",
+   "since": "2026-12-31T11:13:07+08:00",
+   "seen_at": "2026-12-31T11:13:07+08:00"
+  },
+  "publisher": {
+   "state": "done",
+   "since": "2026-12-31T11:18:46+08:00",
+   "seen_at": "2026-12-31T11:18:46+08:00"
+  }
+ },
+ "posts": [
+  {
+   "title": "ChatGPT退流行了嗎？",
+   "format": "video",
+   "published_at": "2026-12-30T20:00:00+08:00",
+   "url": "https://www.instagram.com/reel/Dhka74GBen5/"
+  },
+  {
+   "title": "這3張AI證照，沒考的虧大了",
+   "format": "video",
+   "published_at": "2026-12-29T12:00:00+08:00",
+   "url": "https://www.instagram.com/reel/DhhFzfIRg-5/"
+  },
+  {
+   "title": "GPT 耗電",
+   "format": "video",
+   "published_at": "2026-12-15T12:22:00+08:00",
+   "url": "https://www.instagram.com/reel/Dg9KNaZTHW5/"
+  },
+  {
+   "title": "Meta Muse",
+   "format": "video",
+   "published_at": "2026-12-13T17:39:00+08:00",
+   "url": "https://www.instagram.com/reel/Dg4k6v1snlV/"
+  },
+  {
+   "title": "Gemini 回來了",
+   "format": "video",
+   "published_at": "2026-12-10T21:30:00+08:00",
+   "url": "https://www.instagram.com/reel/DgxQpjLgjsp/"
+  },
+  {
+   "title": "Gemini 改圖",
+   "format": "video",
+   "published_at": null,
+   "url": "https://www.instagram.com/reel/DhS-c4ME4uj/"
+  },
+  {
+   "title": "AI 聽寫字聲音",
+   "format": "video",
+   "published_at": null,
+   "url": "https://www.instagram.com/reel/DhFwjO3RnHa/"
+  }
+ ]
+}
